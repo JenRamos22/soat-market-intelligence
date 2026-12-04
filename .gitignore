@@ -1,0 +1,13 @@
+# Entorno virtual de Python
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos de respaldo
+*_respaldo.py
+*_copia.py
+
+# Archivos temporales de Excel
+~$*
